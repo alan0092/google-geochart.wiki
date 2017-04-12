@@ -5,3 +5,5 @@ AngularJS
 Node.js
 
 Google GeoChart
+
+AWS
