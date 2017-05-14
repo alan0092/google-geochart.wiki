@@ -6,4 +6,8 @@ In this simple example you can:
 
 • Click to highlight/unhighlighted Regions/States
 
+• You can change the colors of the Map (background, region/state, on-click)
+
+• You can Print the Map
+
 Working Example: http://google-geochart.us-west-2.elasticbeanstalk.com/
