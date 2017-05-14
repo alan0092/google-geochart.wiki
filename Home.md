@@ -10,4 +10,6 @@ In this simple example you can:
 
 • You can Print the Map
 
+• You can Reset Map colors and Map selections
+
 Working Example: http://geochart.us-west-1.elasticbeanstalk.com/
