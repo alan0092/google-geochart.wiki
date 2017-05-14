@@ -10,4 +10,4 @@ In this simple example you can:
 
 • You can Print the Map
 
-Working Example: http://google-geochart.us-west-2.elasticbeanstalk.com/
+Working Example: http://geochart.us-west-1.elasticbeanstalk.com/
