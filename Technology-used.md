@@ -1,11 +1,11 @@
-HTML5
+* HTML5
 
-AngularJS
+* AngularJS
 
-Node.js
+* Node.js
 
-Google GeoChart
+* Google GeoChart
 
-Bootstrap
+* Bootstrap
 
-AWS
+* AWS
