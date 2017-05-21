@@ -10,4 +10,6 @@
 
 * Bootstrap
 
+* Javascript
+
 * AWS
