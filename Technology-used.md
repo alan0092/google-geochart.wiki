@@ -2,9 +2,7 @@
 
 * CSS3
 
-* AngularJS
-
-* Node.js
+* PHP
 
 * Google GeoChart
 
@@ -12,4 +10,4 @@
 
 * Javascript
 
-* AWS
+* Heroku
