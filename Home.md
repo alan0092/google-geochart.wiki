@@ -1,15 +1,22 @@
-Welcome to the Google GeoChart wiki!
+# Google GeoChart
 
-In this simple example you can:
+## Overview
 
-• Select between Region and State
+Google GeoChart is an interactive map of the United States that allows users to highlight regions or states, customize colors, and print the map. It is built using the Google Charts GeoChart API: https://developers.google.com/chart/interactive/docs/gallery/geochart
 
-• Click to highlight/unhighlighted Regions/States
+This chart supports two display modes:
 
-• You can change the colors of the Map (background, region/state, on-click)
+- Region mode: Colors entire regions of the US.
+- State mode: Colors individual states of the US.
 
-• You can Print the Map
+## Features
 
-• You can Reset Map colors and Map selections
+- Switch between Region and State views.
+- Click to highlight or unhighlight regions/states.
+- Customize map colors: background, region/state, and highlight color.
+- Print the map directly from the browser.
+- Reset map colors and selections with a single click.
 
-Working Example: http://geochart.us-west-1.elasticbeanstalk.com/
+## Live Demo
+
+https://google-geochart.pages.dev/
